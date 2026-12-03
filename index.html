@@ -1,9 +1,133 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-    <title>:P</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeerthiWIKI</title>
+    <meta name="description" content="Keerthi K P is an Indian software developer, cybersecurity researcher and CTF competitor. KeerthiWIKI is her personal portfolio, written like an encyclopedia article.">
+    <script>
+        /* Apply the saved / system theme before first paint to avoid a flash */
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="icon" href="images/favicon.png">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Keerthi K P – KeerthiWIKI">
+    <meta property="og:description" content="Keerthi K P is an Indian software developer, cybersecurity researcher and CTF competitor. KeerthiWIKI is her personal portfolio, written like an encyclopedia article.">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Keerthi K P",
+        "url": "https://keerthiparam.vercel.app",
+        "alumniOf": "R.M.D. Engineering College",
+        "sameAs": [
+            "https://github.com/keerthiparam",
+            "https://www.linkedin.com/in/keerthiparam",
+            "https://www.instagram.com/keerthiparam_",
+            "https://leetcode.com/u/keerthiparam/"
+        ]
+    }
+    </script>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <p>sneowl</p>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="vector-header">
+        <div class="header-start">
+            <button id="menuToggle" class="icon-btn" type="button" aria-label="Toggle contents sidebar" title="Toggle contents">
+                <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M1 3h18v2H1zm0 6h18v2H1zm0 6h18v2H1z"/></svg>
+            </button>
+            <a class="logo" href="#firstHeading" aria-label="KeerthiWIKI – back to top">
+                <span class="logo-text">
+                    <span class="wordmark">Keerthi<span class="wiki">WIKI</span></span>
+                    <span class="tagline">The personal encyclopedia</span>
+                </span>
+            </a>
+        </div>
+
+        <form id="searchForm" class="header-search" role="search" autocomplete="off">
+            <div class="search-box">
+                <svg class="search-icon" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12.2 13.6a7 7 0 1 1 1.4-1.4l5.4 5.4-1.4 1.4zM3 8a5 5 0 1 0 10 0A5 5 0 0 0 3 8z"/></svg>
+                <input id="searchInput" type="search" placeholder="Search KeerthiWIKI" aria-label="Search KeerthiWIKI" aria-controls="searchResults" aria-expanded="false" spellcheck="false">
+                <kbd class="search-hint" aria-hidden="true">/</kbd>
+            </div>
+            <button class="search-button" type="submit">Search</button>
+            <ul id="searchResults" class="search-results" role="listbox" hidden></ul>
+        </form>
+
+        <div class="header-end">
+            <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+                <svg class="icon-moon" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 1 0 8 8 6 6 0 0 1-8-8z"/></svg>
+                <svg class="icon-sun" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="3.6" fill="currentColor"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10 1.5v2M10 16.5v2M1.5 10h2M16.5 10h2M4 4l1.4 1.4M14.6 14.6 16 16M4 16l1.4-1.4M14.6 5.4 16 4"/></svg>
+            </button>
+        </div>
+    </header>
+
+    <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+    <div class="page">
+
+        <!-- ===================== TABLE OF CONTENTS ===================== -->
+        <aside id="sidebar" class="vector-toc" aria-label="Table of contents">
+            <nav>
+                <div class="toc-title">Contents</div>
+                <ul id="toc-list" class="toc-list"></ul>
+            </nav>
+        </aside>
+
+        <!-- ===================== ARTICLE ===================== -->
+        <main id="content" class="mw-content" tabindex="-1">
+
+            <h1 id="firstHeading" class="firstHeading">Keerthi K P</h1>
+            <nav class="page-tabs" aria-label="Article tools">
+                <div class="tabs-left">
+                    <a class="tab selected" href="#firstHeading">Article</a>
+                    <div class="tab-menu">
+                        <button id="profilesBtn" class="tab tab-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="profilesMenu">Profiles</button>
+                        <ul id="profilesMenu" class="tab-dropdown" hidden>
+                            <li><a href="https://github.com/keerthiparam" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                            <li><a href="https://www.linkedin.com/in/keerthiparam" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                            <li><a href="https://www.instagram.com/keerthiparam_" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                            <li><a href="https://leetcode.com/u/keerthiparam/" target="_blank" rel="noopener noreferrer">LeetCode</a></li>
+                            <li><a href="https://www.studocu.com/in/user/keerthi-kp/50296445" target="_blank" rel="noopener noreferrer">Studocu</a></li>
+                            <li><a href="https://docs.google.com/document/d/1_8awqWlxdFw7RIELNcMUJ54haw1jOJGvTQTLFg4NBT8/export?format=pdf" target="_blank" rel="noopener noreferrer">Résumé (PDF)</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="tabs-right">
+                    <a class="tab" href="https://github.com/keerthiparam/KeerthiWIKI" target="_blank" rel="noopener noreferrer" title="View this site's source code on GitHub">View source</a>
+                </div>
+            </nav>
+            <div id="siteSub" class="site-sub">From KeerthiWIKI, the personal encyclopedia</div>
+
+            <div id="bodyContent" class="mw-body-content">
+                <noscript><p>KeerthiWIKI needs JavaScript to load its article content.</p></noscript>
+                <p id="loadingMsg" class="loading">Loading…</p>
+            </div>
+
+            <footer class="mw-footer">
+                <p id="footerEdited"></p>
+                <p>KeerthiWIKI is a personal portfolio styled after an encyclopedia, made as an easier-to-browse and more descriptive version of her terminal-based portfolio, <a href="https://keerthios.vercel.app/" target="_blank" rel="noopener noreferrer">KeerthiOS</a>. It is an independent project and is not affiliated with Wikipedia or the Wikimedia Foundation.</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Image lightbox -->
+    <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
+        <figure>
+            <img id="lightboxImg" alt="">
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
